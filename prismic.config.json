@@ -1,15 +1,10 @@
 {
-  "repositoryName": "nextjs-starter-prismic-minimal",
+  "repositoryName": "test-preview-bug",
   "libraries": ["./src/slices"],
   "routes": [
     {
-      "type": "page",
-      "uid": "home",
-      "path": "/"
-    },
-    {
-      "type": "page",
-      "path": "/:uid"
+      "type": "home",
+      "path": "/home"
     }
   ]
 }
