@@ -3,8 +3,13 @@
   "libraries": ["./src/slices"],
   "routes": [
     {
-      "type": "home",
-      "path": "/home"
+      "type": "page",
+      "uid": "home",
+      "path": "/"
+    },
+    {
+      "type": "page",
+      "path": "/:uid"
     }
   ]
 }
